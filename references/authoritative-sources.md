@@ -25,7 +25,7 @@ Reviewed 2026-12-27. This access date applies to every row. Dates indicate publi
 | [SHA · GNU sha256sum manual](https://man7.org/linux/man-pages/man1/sha256sum.1%40%40coreutils.html) | Versioned manual | Compute and compare SHA-256 on Linux. |
 | [PS · Microsoft Get-FileHash](https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.utility/get-filehash) | Updated 2025-03-24 | PowerShell stream hashing and SHA-256. |
 | [CLOUD · AWS CloudTrail event history](https://docs.aws.amazon.com/awscloudtrail/latest/userguide/view-cloudtrail-events.html) | Living | Regional management events, limitations and time window. |
-| [INSIDER · CISA insider threat mitigation](https://www.cisa.gov/sites/default/files/2022-11/Insider%20Threat%20Mitigation%20Guide_Final_508.pdf) | 2020-11 | Multidisciplinary assessment. Avoid individual attribution from one signal. |
+| [INSIDER · CISA insider threat mitigation](https://www.govinfo.gov/content/pkg/GOVPUB-HS2-PURL-gpo249055/pdf/GOVPUB-HS2-PURL-gpo249055.pdf) | 2020-11 | Multidisciplinary assessment. Avoid individual attribution from one signal. |
 | [SUPPLY · MITRE ATT&CK T1195](https://attack.mitre.org/techniques/T1195/) | 2018-04-18 | Supplier and build channel exposure. |
 | [PERSIST · MITRE ATT&CK TA0003](https://attack.mitre.org/tactics/TA0003/) | 2018-10-17 | Durable access can survive a restart. |
 | [BACKUP · MITRE ATT&CK T1490](https://attack.mitre.org/techniques/T1490/) | Living | Recovery infrastructure as a distinct target. |

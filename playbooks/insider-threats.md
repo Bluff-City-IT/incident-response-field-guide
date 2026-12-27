@@ -18,4 +18,4 @@ Notify the designated confidential lead. Verify authorization and ordinary work 
 
 [First actions](../START-HERE.md) · [Record decisions](../templates/decisions.md) · [Return to service](../docs/recovery.md)
 
-Sources include [CISA insider threat mitigation](https://www.cisa.gov/sites/default/files/2022-11/Insider%20Threat%20Mitigation%20Guide_Final_508.pdf) · [Joint event logging guidance](https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection). [Scope and dates](../references/authoritative-sources.md)
+Sources include [CISA insider threat mitigation](https://www.govinfo.gov/content/pkg/GOVPUB-HS2-PURL-gpo249055/pdf/GOVPUB-HS2-PURL-gpo249055.pdf) · [Joint event logging guidance](https://www.cyber.gov.au/publication/best-practices-for-event-logging-and-threat-detection). [Scope and dates](../references/authoritative-sources.md)
