@@ -1,0 +1,13 @@
+name: Documentation improvement
+description: Which wording was hard to follow under pressure?
+body:
+  - type: markdown
+    attributes:
+      value: Public discussion only. No incident evidence, names, logs, credentials, screenshots or confidential details. Use Security for vulnerabilities.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Which wording was hard to follow under pressure?
+      description: Give the page, version and proposed improvement using fictional examples.
+    validations:
+      required: true

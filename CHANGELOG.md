@@ -1,0 +1,7 @@
+# Change log
+
+## 0.1.0 · 2026-12-27
+
+First public review edition for small IT teams. Includes the emergency sheet, 15 playbooks, containment decisions, evidence records and offline hash helpers. This edition has no independent forensic certification. [Validation and limitations](VALIDATION.md).
+
+For corrections, use a new version. Archive the affected release, explain the risk and update printed copies. Retain older copies for comparison only.

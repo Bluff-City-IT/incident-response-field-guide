@@ -1,0 +1,13 @@
+name: Feature request
+description: Which decision is missing and what could go wrong?
+body:
+  - type: markdown
+    attributes:
+      value: Public discussion only. No incident evidence, names, logs, credentials, screenshots or confidential details. Use Security for vulnerabilities.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: Which decision is missing and what could go wrong?
+      description: Give the page, version and proposed improvement using fictional examples.
+    validations:
+      required: true

@@ -1,0 +1,55 @@
+{
+  "from": "2026-11-01",
+  "through": "2026-12-27",
+  "dateBasis": "dated public notice, not incident start",
+  "events": [
+    {
+      "disclosure": "2026-11-17",
+      "organization": "Equinor",
+      "classification": "Attack confirmed",
+      "sector": "Energy • Norway",
+      "severity": "Moderate",
+      "impact": "IT systems came under attack. Production continued normally. The Nov 20 update reported the attack stopped and no indication of stolen or altered data.",
+      "timing": "Start unspecified. Original notice Nov 17, updated Nov 20.",
+      "url": "https://www.equinor.com/news/20261711-equinor-detected-cyber-attack",
+      "source": "Equinor statement",
+      "accessed": "2026-12-27"
+    },
+    {
+      "disclosure": "2026-12-07",
+      "organization": "AGCO / PTx",
+      "classification": "Compromise confirmed",
+      "sector": "Agricultural technology • US",
+      "severity": "High",
+      "impact": "Unauthorized access to business and manufacturing systems interrupted some facility operations and order fulfillment. Financial impact was projected. No product safety impact was established.",
+      "timing": "Detected Nov 15. Report date Dec 6. Signed and filed Dec 7.",
+      "url": "https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm",
+      "source": "AGCO Form 8-K, Item 1.05",
+      "accessed": "2026-12-27"
+    },
+    {
+      "disclosure": "2026-12-16",
+      "organization": "Corrective Services NSW",
+      "classification": "Compromise confirmed",
+      "sector": "Government • Australia",
+      "severity": "High",
+      "impact": "Unauthorized access involved current and former offenders’ information. The booking system went offline during containment. Preliminary record estimates are not a count of people.",
+      "timing": "Occurrence unspecified in the ministerial update. System returned with affected functions disabled.",
+      "url": "https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update",
+      "source": "NSW ministerial update",
+      "accessed": "2026-12-27"
+    },
+    {
+      "disclosure": "2026-12-25",
+      "organization": "Ubuntu 26.10 / Anacron",
+      "classification": "Package backdoor confirmed",
+      "sector": "Software supply chain",
+      "severity": "High exposure",
+      "impact": "Canonical documented a backdoor in the distributed package and issued a fix. Local privilege risk. Exploitation of customer systems is unverified here.",
+      "timing": "Advisory date. Insertion date unspecified. Scope is the affected package, not all Ubuntu releases.",
+      "url": "https://ubuntu.com/security/notices/USN-9926-1",
+      "source": "Canonical USN-9926-1",
+      "accessed": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+name: Field guide checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  linux:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          persist-credentials: false
+      - run: python3 toolkit/tests/validate.py
+      - run: bash -n toolkit/linux/hash-copy.sh && shellcheck toolkit/linux/hash-copy.sh
+      - run: python3 toolkit/tests/samples.py
+      - run: python3 toolkit/tests/walkthroughs.py
+      - if: github.event_name != 'pull_request'
+        run: python3 toolkit/tests/validate.py --online
+  windows:
+    if: github.event.repository.private == false
+    runs-on: windows-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@08c6903cd8c0fde910a37f88322edcfb5dd907a8
+        with:
+          persist-credentials: false
+      - name: Lint PowerShell
+        shell: pwsh
+        run: |
+          $script = 'toolkit/windows/Get-CopyDigest.ps1'
+          $tokens = $null
+          $errors = $null
+          $ast = [System.Management.Automation.Language.Parser]::ParseFile((Resolve-Path $script).Path, [ref]$tokens, [ref]$errors)
+          if ($errors.Count) { throw 'PowerShell syntax failure' }
+          $calls = $ast.FindAll({param($n) $n -is [System.Management.Automation.Language.CommandAst]}, $true)
+          foreach ($call in $calls) {
+            if ($call.GetCommandName() -notin 'Set-StrictMode','Get-FileHash') { throw 'Review new command' }
+          }
+          if (Get-Module -ListAvailable PSScriptAnalyzer) {
+            Invoke-ScriptAnalyzer -Path $script -Severity Error -EnableExit
+          }
+      - run: python toolkit/tests/samples.py

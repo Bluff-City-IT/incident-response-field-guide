@@ -1,0 +1,13 @@
+name: General feedback
+description: What could help an on-call team find the right step sooner?
+body:
+  - type: markdown
+    attributes:
+      value: Public discussion only. No incident evidence, names, logs, credentials, screenshots or confidential details. Use Security for vulnerabilities.
+  - type: textarea
+    id: suggestion
+    attributes:
+      label: What could help an on-call team find the right step sooner?
+      description: Give the page, version and proposed improvement using fictional examples.
+    validations:
+      required: true

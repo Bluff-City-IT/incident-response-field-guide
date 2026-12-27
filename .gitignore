@@ -1,0 +1,17 @@
+*.evtx
+*.log
+*.journal
+*.dmp
+*.pcap*
+*.img
+*.raw
+*.zip
+*.pem
+*.key
+*.env
+*.bundle
+.DS_Store
+__pycache__/
+evidence/
+cases/
+out/
