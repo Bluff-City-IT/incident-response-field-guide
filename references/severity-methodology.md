@@ -1,10 +1,15 @@
 # Reading the impact labels
 
-For the [disclosure register](2026-nov-dec-incident-timeline.md), select dated first-party notices with a material operational decision across energy, manufacturing, public services and software distribution. Prefer evidence of consequences over publicity. Exclude unsupported actor claims, repeated coverage and old incidents whose only new event is a fine.
+The [register](2026-nov-dec-incident-timeline.md) covers U.S. and U.K. organizations. Country identifies the organization, not the location of each affected person. Use the earliest external notice, filing, public statement or original research report located in the review. Show the activity dates separately. Exclude previously disclosed incidents when only an updated count or fine falls in the window.
 
-- **High** when a notice confirms sensitive information access, impaired production or an inability to deliver part of a core service.
-- **Moderate** when a confirmed attack required a response but broad operational or data impact was not established. Production continuing does not guarantee every system was clean.
-- **High exposure** is separate. A distributed component was confirmed compromised and can confer privileged access. This describes potential consequences only.
-- **Unrated** when evidence is insufficient. Never substitute potential damage for observed losses.
+## How these cases were selected
 
-Record attempts as attempts, suspicion as unconfirmed and active exploitation only with specific supporting evidence. A vendor advisory or KEV entry alone cannot identify compromised customers. Record the affected product separately from the publisher. Review updates against the same criteria and retain prior versions in Git. These are project judgments, independent of CVSS and official incident ratings.
+- Filter the [Oregon Department of Justice register](https://justice.oregon.gov/consumer/databreach/) by **Reported Date** from November 1 through December 27, 2026. Sort **Number Affected** numerically, largest first. The four leading entries visible December 27 were Avant, Guitar Center, E Dating for Free and Osaic Wealth. Check each against the company’s notice. Oregon publishes initial reports and does not incorporate later corrections into the displayed totals. Other jurisdictions may have different or additional cases.
+- Select government incidents for documented scale. The government cases here cover disruption of national online services, a reported compromise across dozens of public bodies and millions of contact records. Identify researcher findings separately from agency statements. Exclude unverified claims and the total population served by a provider.
+- Keep people, records, systems and service interruptions separate. Never add them together or use them to estimate damage, fraud or a trend.
+
+## Editorial response impact
+
+**High** means the response involves at least one million people or records, documented access across multiple public bodies, or disruption of a national public service during containment of a confirmed attack. All seven entries meet at least one criterion. Leave cases without sufficient evidence unrated.
+
+The rating describes the scale of work facing responders. Individual risk can be low even in a large breach. The labels carry no official endorsement and have no relationship to CVSS. Keep the original source, access date and previous versions in Git when correcting a figure.

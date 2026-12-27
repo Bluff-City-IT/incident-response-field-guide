@@ -1,5 +1,9 @@
 # Change log
 
+## Main · 2026-12-27
+
+Updated the [disclosure register](references/2026-nov-dec-incident-timeline.md) and selection method for seven U.S. and U.K. cases. The emergency guidance and locked 0.1.1 downloads are unchanged.
+
 ## 0.1.1 · 2026-12-27
 
 Added [download verification](VERIFY.md) and automatic checks of the GitHub release attestation and the files inside the offline ZIP. The emergency guidance is unchanged.

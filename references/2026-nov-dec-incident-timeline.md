@@ -1,43 +1,81 @@
-# Public disclosure register
+# Major U.S. and U.K. incident disclosures
 
-**Research cutoff 27 December 2026.** Scope begins 1 November. Each date is the publication of the cited notice or filing. Earlier events and later revisions can differ. Sources accessed 27 December. [Structured data](2026-nov-dec-incident-timeline.json) · [Impact method](severity-methodology.md)
+**November 1 through December 27, 2026.** Earliest dated public notice, filing or research disclosure located for each incident. Activity may have occurred earlier. All sources checked December 27. [Structured data](2026-nov-dec-incident-timeline.json) · [Selection and impact method](severity-methodology.md)
 
-## 2026-11-17 · Equinor
+The four U.S. companies had the largest initial counts in the [Oregon Department of Justice register](https://justice.oregon.gov/consumer/databreach/) for reports filed during this window and visible at review. Search by company name for the figures. The three government cases illustrate disruption to national services, access across agencies and large-scale exposure of contact data. These measures cannot support a single national or international ranking.
 
-Energy • Norway · **Attack confirmed** · Moderate
+## 2026-11-25 · Osaic Wealth
 
-IT systems came under attack. Production continued normally. The Nov 20 update reported the attack stopped and no indication of stolen or altered data.
+US · Investment services · **Confirmed client data breach** · High response impact
 
-Start unspecified. Original notice Nov 17, updated Nov 20. [Equinor statement](https://www.equinor.com/news/20261711-equinor-detected-cyber-attack)
+Osaic reported 3,336,120 people affected. The Iowa notice confirms that the information taken included Social Security and financial account numbers. The fields exposed can vary by person.
 
-## 2026-12-07 · AGCO / PTx
+Access occurred November 1–9. Osaic began mailing notices November 25 and filed with the states November 30.
 
-Agricultural technology • US · **Compromise confirmed** · High
+[Osaic filing in Iowa, Nov 30](https://www.iowaattorneygeneral.gov/media/cms/11302026_Osaic_Wealth_Inc_29F7E2F5A626F.pdf) · [Oregon initial report, 2026-11-30](https://justice.oregon.gov/consumer/databreach/)
 
-Unauthorized access to business and manufacturing systems interrupted some facility operations and order fulfillment. Financial impact was projected. No product safety impact was established.
+## 2026-11-27 · Department for Work and Pensions
 
-Detected Nov 15. Report date Dec 6. Signed and filed Dec 7. [AGCO Form 8-K, Item 1.05](https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/agco-20261206x8k.htm)
+UK · Government services · **Confirmed attack and precautionary shutdown** · High response impact
 
-## 2026-12-16 · Corrective Services NSW
+DWP took some online services offline, including Tell Us Once. Regular benefit and pension payments continued. Investigators found that someone accessed internal system credentials and found no evidence of access to customer data or passwords.
 
-Government • Australia · **Compromise confirmed** · High
+DWP took services offline on November 26. It published its notice November 27 and updated it December 18.
 
-Unauthorized access involved current and former offenders’ information. The booking system went offline during containment. Preliminary record estimates are not a count of people.
+[DWP statement, Nov 27, updated Dec 18](https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services)
 
-Occurrence unspecified in the ministerial update. System returned with affected functions disabled. [NSW ministerial update](https://www.nsw.gov.au/ministerial-releases/corrective-services-nsw-cyber-security-update)
+## 2026-12-01 · Christian Dating for Free
 
-## 2026-12-25 · Ubuntu 26.10 / Anacron
+US · Online services · **Confirmed member data theft** · High response impact
 
-Software supply chain · **Package backdoor confirmed** · High exposure
+E Dating for Free reported 3,822,142 people affected. Someone copied member data that could include email addresses, profile information and, for a limited number, passwords. The notice reports no evidence that anyone copied private messages.
 
-Canonical documented a backdoor in the distributed package and issued a fix. Local privilege risk. Exploitation of customer systems is unverified here.
+The company traced activity to October 31 and discovered the breach November 7. Oregon lists December 1 for member notices and December 3 for the filing.
 
-Advisory date. Insertion date unspecified. Scope is the affected package, not all Ubuntu releases. [Canonical USN-9926-1](https://ubuntu.com/security/notices/USN-9926-1)
+[Member notice filed in California, undated sample](https://oag.ca.gov/system/files/ChristianDatingForFreeNoticeofDataBreach.pdf) · [Oregon initial report, 2026-12-03](https://justice.oregon.gov/consumer/databreach/)
 
-Cross-checks include the [SEC filing directory, Dec 7](https://www.sec.gov/Archives/edgar/data/880266/000110465926135257/), the [NSW Privacy Commissioner, Dec 16](https://www.ipc.nsw.gov.au/news-events/statements/statement-relating-corrective-services) and [Canonical’s affected-version table, Dec 25](https://ubuntu.com/security/CVE-2026-159651).
+## 2026-12-07 · Avant
 
-## Can we infer an increase?
+US · Consumer finance · **Confirmed breach using vendor credentials** · High response impact
 
-[Check Point Research, Dec 8](https://blog.checkpoint.com/security/november-2026-cyber-threat-landscape-record-ransomware-rising-genai-risk-and-n0n-taking-the-top-spot) reports 2,332 weekly attacks per organization on average in November, up 16% versus November 2025 and down 9% versus October 2026. Both comparisons use the publisher’s same reported measure. This is one provider’s telemetry. Coverage and organization mix may change. Counts of attacks do not measure successful compromises, harm or an individual organization’s odds.
+Avant reported 10,986,148 people affected. An intruder used a vendor’s credentials to access Avant data. The information varied by person and included identity and banking details.
 
-No complete December or comparable severity series was established. Detection, filing and reporting delays also separate notices from activity. The four selected disclosures cannot establish a trend, relative risk or a global ranking.
+Avant traced access back to April 8. It identified an alert October 27 and confirmed personal information was involved November 7. Notices and filings followed December 7.
+
+[Avant filing in Iowa, Dec 7](https://www.iowaattorneygeneral.gov/media/cms/1272026_Avant_LLC_BF3BF5C5AAC99.pdf) · [Oregon initial report, 2026-12-07](https://justice.oregon.gov/consumer/databreach/)
+
+## 2026-12-11 · U.S. government systems
+
+US · Federal, state and local government · **Compromise reported by researchers** · High response impact
+
+Infrawatch reported successful access to 81 servers across 65 government bodies, including courts. This is the research team’s finding. It does not establish the volume of any data taken or independent confirmation by every agency.
+
+Infrawatch dated the intrusions to December 9–10 and published its findings December 11.
+
+[Infrawatch research, Dec 11](https://infrawatch.com/blog/artex-us-government-servers-nemesiis)
+
+## 2026-12-16 · Guitar Center
+
+US · Retail · **Confirmed order data theft** · High response impact
+
+Guitar Center reported 4,372,397 people affected. An intruder took an online order file with encrypted payment card numbers and also took the encryption key. Many cards had expired. The count measures people affected, not fraudulent transactions.
+
+The theft occurred November 27. Guitar Center confirmed it December 5 and filed December 16. Oregon lists December 23 for individual notices.
+
+[Guitar Center filing in Iowa, Dec 16](https://www.iowaattorneygeneral.gov/media/cms/12162026_Guitar_Center_Inc_7296907E9ABAD.pdf) · [Oregon initial report, 2026-12-16](https://justice.oregon.gov/consumer/databreach/)
+
+## 2026-12-18 · HM Revenue & Customs
+
+UK · Tax administration · **Confirmed contact data breach in 2023** · High response impact
+
+Someone accessed 8.5 million customer contact records in 2023. HMRC reports that no tax accounts were accessed and that it found no related financial loss. The scale drives the editorial rating here. HMRC describes the regulator’s assessment of the information as low risk.
+
+The incident occurred in late 2023. HMRC learned of it in January 2024 and notified the regulator in February 2024. Its public response is dated December 18, 2026.
+
+[HMRC statement, Dec 18](https://www.gov.uk/government/publications/hmrcs-response-to-the-information-commission-report/hmrcs-response-to-the-information-commission-report-on-a-2023-data-incident) · [Information Commissioner’s Office, Dec 22](https://ico.org.uk/about-the-ico/media-centre/news-and-blogs/2026/12/hmrc-reprimanded-over-cyber-security-failings/)
+
+## What the evidence supports
+
+A team may need to decide how to isolate a system, preserve evidence or keep an essential service running before it knows the full extent of a breach. The [first 15 minutes](../START-HERE.md) cover those decisions.
+
+These seven disclosures cannot establish a rise in attack frequency or severity. December is incomplete. Reporting delays, different counting rules and missing cases limit comparisons. No comparable U.S. and U.K. severity series was established for this period.
