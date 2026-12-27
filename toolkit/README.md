@@ -4,7 +4,7 @@
 
 ## Before an incident
 
-1. Obtain the [versioned release](https://github.com/Bluff-City-IT/incident-response-field-guide/releases) on a trusted machine. Confirm the exact owner and tag through a separately trusted record. Compare each file with the release SHA256SUMS using Get-FileHash or sha256sum. A checksum downloaded alongside a file detects corruption but cannot authenticate a compromised source. If trust is uncertain, stop.
+1. Follow [Check your download](../VERIFY.md) and obtain the [versioned release](https://github.com/Bluff-City-IT/incident-response-field-guide/releases) on a trusted machine. Confirm the exact owner and tag through a separately trusted record. Compare each file with the release SHA256SUMS using Get-FileHash or sha256sum. A checksum downloaded alongside a file detects corruption but cannot authenticate a compromised source. If trust is uncertain, stop.
 2. Read both short scripts. Run the synthetic test on the matching platform. Record the approved version, file digests, review date and owner separately. Store a verified offline copy with the PDF and a printed contact list. Recheck after updates.
 3. Prepare a restricted local destination, case IDs, capacity and a handoff process. Linux directories should be owner-only. On Windows, check inherited access control before use. Test restoration of an encrypted sample. Do not install tools or relax execution policy during response.
 

@@ -8,7 +8,7 @@
 
 **Pause before rebooting, deleting files, clearing logs, resetting everyone or reconnecting.** These can destroy evidence or reopen access. Never let collection delay urgent containment.
 
-[First 15 minutes](START-HERE.md) · [Print one page](quick-reference/first-15-minutes.pdf) · [Mistakes to avoid](docs/critical-mistakes.md) · [Who to call](docs/escalation.md) · [Offline field guide](quick-reference/field-guide.pdf)
+[First 15 minutes](START-HERE.md) · [Print one page](quick-reference/first-15-minutes.pdf) · [Mistakes to avoid](docs/critical-mistakes.md) · [Who to call](docs/escalation.md) · [Offline field guide](quick-reference/field-guide.pdf) · [Check a download](VERIFY.md)
 
 ## What are you seeing?
 

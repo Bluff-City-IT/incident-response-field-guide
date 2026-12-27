@@ -1,0 +1,47 @@
+name: Verify published downloads
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Published release tag
+        type: string
+        required: true
+permissions:
+  contents: read
+  attestations: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - name: Verify GitHub release and all seven assets
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name || inputs.version }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          for attempt in 1 2 3 4 5; do
+            if gh release verify "$TAG" --repo "$GH_REPO"; then break; fi
+            if [[ "$attempt" == 5 ]]; then exit 1; fi
+            sleep 12
+          done
+          files=(first-15-minutes.pdf field-guide.pdf hash-copy.sh Get-CopyDigest.ps1 FILES.sha256 SHA256SUMS "incident-response-field-guide-$TAG.zip")
+          for asset in "${files[@]}"; do
+            gh release download "$TAG" --repo "$GH_REPO" --pattern "$asset"
+            gh release verify-asset "$TAG" "$asset" --repo "$GH_REPO"
+          done
+          sha256sum --check --strict SHA256SUMS
+          python3 - "$TAG" <<'PY'
+          import hashlib, sys, zipfile
+          from pathlib import Path
+          files = Path("FILES.sha256").read_text().splitlines()
+          with zipfile.ZipFile("incident-response-field-guide-"+sys.argv[1]+".zip") as z:
+              names = sorted(f for f in z.namelist() if not f.endswith("/"))
+              assert files == [hashlib.sha256(z.read(f)).hexdigest()+"  "+f for f in names]
+              print(len(names), "verified files in ZIP")
+          PY

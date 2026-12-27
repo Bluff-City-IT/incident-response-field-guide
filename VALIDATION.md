@@ -1,6 +1,6 @@
 # Validation and limitations
 
-**0.1.0 · 27 December 2026** | Review edition. This is an editorial review and a set of synthetic checks. No independent forensic certification, legal opinion or production exercise is implied.
+**0.1.1 · 27 December 2026** | Review edition. This is an editorial review and a set of synthetic checks. No independent forensic certification, legal opinion or production exercise is implied.
 
 ## Walkthroughs
 
@@ -23,4 +23,4 @@ Run `python3 toolkit/tests/walkthroughs.py` for the four synthetic navigation ch
 
 Review the [workflow results](https://github.com/Bluff-City-IT/incident-response-field-guide/actions) for the exact commit. Built-in checks catch common Markdown and link errors, suspicious key patterns, extra file types and unreviewed action references. No package manager is required by the helpers. Review any new command, runtime dependency and workflow pin manually. Online checks flag blocked, throttled and unreachable sources for review and fail on missing pages. Four CISA addresses returned HTTP 403 during initial direct checking. Indexed official documents and the IC3 copy were consulted. Verify their current editions before operational reliance.
 
-Use release checksums to compare files and independently verify the trusted source. No project signing key is assumed. Avoid unverified third-party binaries. Report unsafe instructions through [private disclosure](SECURITY.md).
+See [download verification](VERIFY.md) for GitHub release attestations and checksums. GitHub signs the release record. No personal signing key is used. Avoid unverified third-party binaries. Report unsafe instructions through [private disclosure](SECURITY.md).
